@@ -1,0 +1,2 @@
+* Tên dự án: Phần mềm quản lý cửa hàng cho thuê board games. Dự án nhằm xây dựng một phần mềm quản lý cửa hàng có khà năng quản lý tồn kho, đơn thuê, thông tin khách hàng,… Từ đó, giúp chủ cửa hàng tối ưu hóa quá trình kinh doanh và nâng cao hiệu quả hoạt động của cửa hàng. Bên cạnh đó, dự án cung cấp cho khách hàng một công cụ thuê board game tiện lợi, nhanh chóng thông qua trang web online, giúp tiết kiệm thời gian công sức của cả chủ cửa hàng và khách hàng. 
+* Dự án được thực hiện bởi: Trần Trúc Quỳnh, Lương Thị Thúy Diễm, Nguyễn Thị Bích Dao.
