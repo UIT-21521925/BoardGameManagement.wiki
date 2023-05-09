@@ -1,4 +1,4 @@
-# Tên dự án: Phần mềm quản lý cửa hàng cho thuê board games
+# Phần mềm quản lý cửa hàng cho thuê board games
 ## Mục tiêu:
 Mục đích của tài liệu này là để cung cấp mô tả chi tiết về các yêu cầu  cho phần mềm hỗ trợ việc cho thuê board game. Nó sẽ minh họa mục đích cụ thể và thông tin chi tiết cho việc phát triển hệ thống. Tài liệu này sẽ nói lên đầy đủ về các ràng buộc của hệ thống, giao diện người dùng và tương tác với các ứng dụng bên ngoài(máy in). Nó được đề xuất cho khách hàng phê duyệt và là tài liệu tham khảo đầu vào cho các giai đoạn thiết kế, lập trình, kiểm thử trong quy trình sản xuất phần mềm này.
 ## Phạm vi:
@@ -27,4 +27,5 @@ Phần mềm hỗ trợ bán hàng được cài đặt trên hệ th�
 6. User story: cung cấp một số trường hợp sử dụng (user story) của dự án. Bao gồm các mục như:
 - Mô tả vể người sử dụng dự án.
 - Những yêu cầu của người sử dụng dự án.
-## Dự án được thực hiện bởi: Trần Trúc Quỳnh, Lương Thị Thúy Diễm, Nguyễn Thị Bích Dao.
+## Dự án được thực hiện bởi: 
+Trần Trúc Quỳnh, Lương Thị Thúy Diễm, Nguyễn Thị Bích Dao.
