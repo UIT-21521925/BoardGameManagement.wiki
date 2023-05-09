@@ -1,4 +1,4 @@
-# Tên dự án: 
+## Tên dự án: 
 Phần mềm quản lý cửa hàng cho thuê board games. 
 ## Mô tả tổng quan về dự án:
 Dự án này là một ứng dụng quản lí cho thuê board game sử dụng công nghệ Windows Form để thiết kế giao diện người dùng và hệ quản trị cơ sở dữ liệu MongoDB để lưu trữ thông tin về các trò chơi, người thuê, lịch sử thuê, báo cáo và các ưu đãi của cửa hàng. Ngoài ra, dự án cũng sử dụng công nghệ web để thiết kế một trang web đơn giản cho phép khách hàng để xem những board game còn hàng, đặt trước board game, tìm kiếm và xem thông tin về các board game. Từ đó, giúp chủ cửa hàng tối ưu hóa quá trình kinh doanh và nâng cao hiệu quả hoạt động của cửa hàng. Bên cạnh đó, dự án cung cấp cho khách hàng một công cụ thuê board game tiện lợi, nhanh chóng thông qua trang web online, giúp tiết kiệm thời gian công sức của cả chủ cửa hàng và khách hàng.
