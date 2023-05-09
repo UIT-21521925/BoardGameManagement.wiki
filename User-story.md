@@ -8,9 +8,13 @@ Là một chủ cửa hàng, tôi muốn biết được thông tin khách hàng
 
 
 **2. Khách hàng**
-Là người sử dụng trang web của cửa hàng cho thuê Board Game, tôi muốn :
-- Xem được danh sách tất cả các board game còn hàng của cửa hàng
-- Xem thông tin chi tiết của mỗi board game
+
+Là người sử dụng trang web của cửa hàng cho thuê Board Game :
+
+Tôi muốn xem được tất cả các board game còn hàng của cửa hàng sau khi truy cập vào trang web để tôi không cần thực hiện thêm bất kì thao tác nào, hay chuyển qua giao diện nào khác mới có thể xem được tất cả sản phẩm
+
+Tôi muốn xem thông tin chi tiết của mỗi board game để tôi có thể hình dung sản phẩm trước khi thuê một trò chơi và trò chơi đó có phù hợp với nhu cầu không
+
 - Tìm kiếm phân loại  board game 
 - Đặt trước board game khi muốn thuê
 - Tôi có thể biết được địa chỉ của cửa hàng
