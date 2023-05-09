@@ -1,4 +1,4 @@
-# - Tên dự án: Phần mềm quản lý cửa hàng cho thuê board games
+# Tên dự án: Phần mềm quản lý cửa hàng cho thuê board games
 ## Mục tiêu:
 Mục đích của tài liệu này là để cung cấp mô tả chi tiết về các yêu cầu  cho phần mềm hỗ trợ việc cho thuê board game. Nó sẽ minh họa mục đích cụ thể và thông tin chi tiết cho việc phát triển hệ thống. Tài liệu này sẽ nói lên đầy đủ về các ràng buộc của hệ thống, giao diện người dùng và tương tác với các ứng dụng bên ngoài(máy in). Nó được đề xuất cho khách hàng phê duyệt và là tài liệu tham khảo đầu vào cho các giai đoạn thiết kế, lập trình, kiểm thử trong quy trình sản xuất phần mềm này.
 ## Phạm vi:
