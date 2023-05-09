@@ -27,5 +27,10 @@ Phần mềm hỗ trợ bán hàng được cài đặt trên hệ th�
 6. User story: cung cấp một số trường hợp sử dụng (user story) của dự án. Bao gồm các mục như:
 - Mô tả vể người sử dụng dự án.
 - Những yêu cầu của người sử dụng dự án.
+7. Quy trình nghiệp vụ: mô tả chi tiết các quy trình cần thiết để thực hiện quản lý cửa hàng cho thuê board games một cách hiệu quả. Bao gồm các mục như:
+- Mục đích quy trình
+- Mô tả quy trình
+- Danh sách các bước cần thiết để hoàn thành quy trình
+- Các biểu đồ, biểu mẫu để theo dõi quy trình
 ## Dự án được thực hiện bởi: 
 Trần Trúc Quỳnh, Lương Thị Thúy Diễm, Nguyễn Thị Bích Dao.
