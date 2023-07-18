@@ -14,23 +14,24 @@ Phần mềm hỗ trợ bán hàng được cài đặt trên hệ th�
 - Các yêu cầu cần thiết để triển khai dự án.
 - Các bước để cấu hình môi trường triển khai.
 - Các vấn đề phát sinh và hướng dẫn khắc phục.
-3. Chức năng và tính năng: phần này mô tả các chức năng và tính năng của dự án, giúp người đọc hiểu được nhu cầu mà dự án giải quyết. Bao gồm các mục như:
-- Mô tả chi tiết về các chức năng và tính năng của dự án.
-- Các tính năng đang được phát triển hoặc dự kiến trong tương lai
-4. Giao diện người dùng: phần này mô tả giao diện người dùng của dự án, từ giao diện trang chủ đến giao diện các trang con, giúp người đọc hiểu được cách sử dụng dự án. Bao gồm các mục như:
-- Mô tả chi tiết về giao diện người dùng.
-- Các bản cập nhật và thay đổi về giao diện người dùng.
-- Hướng dẫn sử dụng giao diện người dùng.
-5. API và tài liệu kỹ thuật: mô tả các API và tài liệu kỹ thuật của dự án.Bao gồm các mục: 
-- Mô tả các API và các tham số yêu cầu được đưa ra trong các yêu cầu API.
-- Cung cấp các ví dụ về cách sử dụng API. 
-6. User story: cung cấp một số trường hợp sử dụng (user story) của dự án. Bao gồm các mục như:
+3. User story: cung cấp một số trường hợp sử dụng (user story) của dự án. Bao gồm các mục như:
 - Mô tả vể người sử dụng dự án.
 - Những yêu cầu của người sử dụng dự án.
-7. Quy trình nghiệp vụ: mô tả chi tiết các quy trình cần thiết để thực hiện quản lý cửa hàng cho thuê board games một cách hiệu quả. Bao gồm các mục như:
+4. Quy trình nghiệp vụ: mô tả chi tiết các quy trình cần thiết để thực hiện quản lý cửa hàng cho thuê board games một cách hiệu quả. Bao gồm các mục như:
 - Mục đích quy trình
 - Mô tả quy trình
 - Danh sách các bước cần thiết để hoàn thành quy trình
 - Các biểu đồ, biểu mẫu để theo dõi quy trình
+5. Chức năng và tính năng: phần này mô tả các chức năng và tính năng của dự án, giúp người đọc hiểu được nhu cầu mà dự án giải quyết. Bao gồm các mục như:
+- Mô tả chi tiết về các chức năng và tính năng của dự án.
+- Các tính năng đang được phát triển hoặc dự kiến trong tương lai
+6. Giao diện người dùng: phần này mô tả giao diện người dùng của dự án, từ giao diện trang chủ đến giao diện các trang con, giúp người đọc hiểu được cách sử dụng dự án. Bao gồm các mục như:
+- Mô tả chi tiết về giao diện người dùng.
+- Các bản cập nhật và thay đổi về giao diện người dùng.
+- Hướng dẫn sử dụng giao diện người dùng.
+7. API và tài liệu kỹ thuật: mô tả các API và tài liệu kỹ thuật của dự án.Bao gồm các mục: 
+- Mô tả các API và các tham số yêu cầu được đưa ra trong các yêu cầu API.
+- Cung cấp các ví dụ về cách sử dụng API. 
+
 ## Dự án được thực hiện bởi: 
 Trần Trúc Quỳnh, Lương Thị Thúy Diễm, Nguyễn Thị Bích Dao.
