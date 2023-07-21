@@ -4,7 +4,7 @@ Mục đích của tài liệu này là để cung cấp mô tả chi ti�
 ## Phạm vi:
 Phần mềm hỗ trợ bán hàng được cài đặt trên hệ thống máy tính tại quầy thu ngân, giúp nhân viên thanh toán hóa đơn của khách hàng nhanh chóng, chính xác và dễ dàng thực hiện việc in hóa đơn cho khách hàng. Đồng thời phục vụ cho người chủ cửa hàng thống kê, kiểm soát doanh thu của cửa hàng. Là cơ sở giao tiếp của các thành viên, là căn cứ để thiết kế, kiểm thử.
 ## Mô tả tài liệu:
-1. Giới thiệu về dự án: phần này mô tả sơ lược về dự án, nhằm giới thiệu cho người đọc hiểu được mục đích, tầm quan trọng, độ phổ biến và ứng dụng của dự án.Bao gồm các mục như:
+1. Giới thiệu về dự án: phần này mô tả sơ lược về dự án, nhằm giới thiệu cho người đọc hiểu được mục đích, tầm quan trọng, độ phổ biến và ứng dụng của dự án. Bao gồm các mục như:
 - Mô tả tổng quan về dự án.
 - Mục tiêu của dự án.
 - Tác giả và đội ngũ phát triển của dự án.
@@ -42,9 +42,7 @@ Phần mềm hỗ trợ bán hàng được cài đặt trên hệ th�
 - Mô tả chi tiết về giao diện người dùng.
 - Các bản cập nhật và thay đổi về giao diện người dùng.
 - Hướng dẫn sử dụng giao diện người dùng.
-9. Cơ sở dữ liệu: là thiết kế cơ sở dữ liệu dành cho dự án. Bao gồm:
-
-
+9. Cơ sở dữ liệu: là thiết kế cơ sở dữ liệu dành cho dự án.
 
 ## Dự án được thực hiện bởi: 
 Trần Trúc Quỳnh, Lương Thị Thúy Diễm, Nguyễn Thị Bích Dao.
