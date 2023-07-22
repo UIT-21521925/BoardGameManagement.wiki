@@ -2,7 +2,7 @@
 ## Mục tiêu:
 Mục đích của tài liệu này là để cung cấp mô tả chi tiết về các yêu cầu  cho phần mềm hỗ trợ việc cho thuê board game. Nó sẽ minh họa mục đích cụ thể và thông tin chi tiết cho việc phát triển hệ thống. Tài liệu này sẽ nói lên đầy đủ về các ràng buộc của hệ thống, giao diện người dùng và tương tác với các ứng dụng bên ngoài. Nó được đề xuất cho khách hàng phê duyệt và là tài liệu tham khảo đầu vào cho các giai đoạn thiết kế, lập trình, kiểm thử trong quy trình sản xuất phần mềm này.
 ## Phạm vi:
-Phần mềm hỗ trợ bán hàng được cài đặt trên hệ thống máy tính tại quầy thu ngân, giúp nhân viên thanh toán hóa đơn của khách hàng nhanh chóng, chính xác và dễ dàng thực hiện việc in hóa đơn cho khách hàng. Đồng thời phục vụ cho người chủ cửa hàng thống kê, kiểm soát doanh thu của cửa hàng. Là cơ sở giao tiếp của các thành viên, là căn cứ để thiết kế, kiểm thử.
+Phần mềm hỗ trợ bán hàng được cài đặt trên hệ thống máy tính tại quầy thu ngân, giúp nhân viên thực hiện giao dịch với khách hàng nhanh chóng, chính xác và dễ dàng thực hiện các nghiệp vụ khác. Đồng thời phục vụ cho người chủ cửa hàng thống kê, kiểm soát doanh thu của cửa hàng. Là cơ sở giao tiếp của các thành viên, là căn cứ để thiết kế, kiểm thử.
 ## Mô tả tài liệu:
 1. Giới thiệu về dự án: phần này mô tả sơ lược về dự án, nhằm giới thiệu cho người đọc hiểu được mục đích, tầm quan trọng, độ phổ biến và ứng dụng của dự án. Bao gồm các mục như:
 - Mô tả tổng quan về dự án.
